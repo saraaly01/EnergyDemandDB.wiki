@@ -18,35 +18,38 @@ Our database will eliminate trivial and redundant data found in the Sustainabili
 
 ## Artifacts
 ## 2a
-[2a Proposal Paper](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2a/2a_Proposal_Paper.pdf)
+[2a Proposal Paper](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/2a/2a_Proposal_Paper.pdf)
 ## 2b 
-[2b Proposal Paper](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/2b_Proposal_Paper.pdf)
+[2b Proposal Paper](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/2b/2b_Proposal_Paper.pdf)
 ## Stage 3
-[Stage-3 Mid-Semester Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/MidSemester%20Presentation.pdf)
+[Stage-3 Mid-Semester Presentation](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/3/MidSemester%20Presentation.pdf)
 
-[Stage-3 Mid-Semester Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/3/Midsemester%20Project%20Report.pdf)
+[Stage-3 Mid-Semester Report](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/3/Midsemester%20Project%20Report.pdf)
 ## Energy Demand View Diagram
-![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase1.jpg)
+![](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/2b/UseCase1.jpg)
 ## General Statistics View Diagram
-![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/2b/UseCase2.jpg)
+![](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/2b/UseCase2.jpg)
 
 ## Database Model (For Stage III)
 
 ![](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/3/ER_Diagram.png)
 
 ## Stage IV  
-[Stage-4 Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/4/StageIV_Report.pdf)
+[Stage-4 Report](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/4/StageIV_Report.pdf)
 
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/4/StageIV_ER_Diagram.png)
 ![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/4/StageIV_relationalSchema.png)
 
 ## Stage Va
-[Stage-5 Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/Stage_Va.pdf)
+[Stage-5 Report](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/5a/Stage_Va.pdf)
 
-![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/ER_Diagram_5a.png)
-![](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/5a/Relation_Schema_5a.png)
+![](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/5a/ER_Diagram_5a.png)
+![](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/5a/Relation_Schema_5a.png)
 
 ## Stage VI/VII
-[Stage-VII Report](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/Final%20Report%20StageVII.pdf)
+[Stage-VII Report](https://github.comsaraaly01/EnergyDemandDB/blob/main/doc/7/Final%20Report%20StageVII.pdf)
 
-[Stage-VI Presentation](https://github.com/TCNJ-degoodj/cab-project-02-2/blob/main/doc/7/EDG%20Presentation.pdf)
+[Stage-VI Presentation](https://github.com/saraaly01/EnergyDemandDB/blob/main/doc/7/EDG%20Presentation.pdf)
+
+
+
